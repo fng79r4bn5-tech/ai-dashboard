@@ -1,0 +1,30 @@
+# Secrets and personal settings
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+token.json
+
+# Real personal data
+portfolio.csv
+dashboard.html
+dashboard.demo.html
+data/
+logs/
+
+# Machine-specific schedules (templates live in deploy/)
+com.*.plist
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+._*
+
+# Private setup notes
+README.local.md
+schedule.toml

@@ -1,0 +1,2 @@
+[{"days_ago": 2, "ticker": "ACME", "owner": "Jane Placeholder", "role": "Chief Example Officer", "action": "Sold", "shares": 1000, "value": 222220},
+ {"days_ago": 6, "ticker": "FAKE", "owner": "John Sample", "role": "Director", "action": "Bought", "shares": 500, "value": 5555}]

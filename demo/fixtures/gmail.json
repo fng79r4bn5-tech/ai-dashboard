@@ -1,0 +1,3 @@
+[{"sender": "Sample Recruiter", "subject": "DEMO: Thanks for applying to Acme Capital", "time": "Jan 1, 9:00 AM", "url": "https://example.com/"},
+ {"sender": "Example Bank", "subject": "DEMO: Your statement is ready", "time": "Jan 1, 8:00 AM", "url": "https://example.com/"},
+ {"sender": "Placeholder News", "subject": "DEMO: Morning newsletter", "time": "Jan 1, 7:00 AM", "url": "https://example.com/"}]

@@ -1,0 +1,11 @@
+{"applied": [["Total applied:", "5"], [],
+  ["COMPANY","ROLE","LOCATION","APPLIED ON","STAGE","REFERRAL","NEXT STEP","FOLLOW UP BY","NOTES"],
+  ["Acme Capital","DEMO Finance Intern","Exampleville","2000-01-01","INTERVIEW","No","Prepare for the demo interview","","Sample row."],
+  ["Example Bank","DEMO Analyst Intern","Sample City","2000-01-02","PASSED SCREEN","No","Send a follow-up","2000-01-03","Sample row."],
+  ["Placeholder Partners","DEMO Wealth Intern","Remote","2000-01-03","APPLIED","No","","","Sample row."],
+  ["Sample Asset Mgmt","DEMO FP&A Intern","Remote","2000-01-04","APPLIED","No","","","Sample row."],
+  ["Test Industries","DEMO Treasury Intern","Exampleville","2000-01-05","REJECTED","No","","","Sample row."]],
+ "pipeline": [["Pipeline roles:", "2"], [],
+  ["STATUS","COMPANY","ROLE","LOCATION","TIMING","CONTACT","EMAIL/PHONE","LINK","NOTES"],
+  ["ACT THIS WEEK"], ["APPLY","Fictional Fund","DEMO Investment Intern","Remote","Sample timing","","","https://example.com/","Sample row."],
+  ["OPEN NOW"], ["CHECK FIT","Imaginary Corp","DEMO Strategy Intern","Sample City","Sample timing","","","https://example.com/","Sample row."]]}

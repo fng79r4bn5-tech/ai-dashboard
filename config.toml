@@ -1,0 +1,52 @@
+# Non-private settings. Private values (name, vault, Canvas URL, Sheet ID, emails) live in .env.
+# Edit and save; the next run picks them up.
+
+timezone = "America/Los_Angeles"
+
+[obsidian]
+skip_folders = ["04 Archive", ".obsidian", ".trash"]
+brief_folder = "00 Inbox"              # where the Daily Brief note is saved
+
+[gmail]
+max_emails = 10
+
+[canvas]
+days_ahead = 7
+
+[briefing]
+timeout_seconds = 60
+model = "sonnet"                       # which Claude model writes the briefing
+
+[portfolio]
+file = "portfolio.csv"                 # ticker,shares,cost_basis  (use CASH for cash; delete the file to hide the tab)
+
+[insiders]
+enabled = true
+days = 30                              # look back this many days of SEC Form 4 filings
+max_filings_per_stock = 25
+
+[recruiting]
+pipeline_note = "01 Projects/internship-pipeline.md"
+handoff_note = "03 Resources/internship-search-handoff.md"
+prep_note = "03 Resources/interview-prep.md"
+recruiter_days = 30                    # look back this many days for unread recruiter mail
+# Mail from these domains always counts as recruiting mail (applicant tracking systems and job sites).
+# Companies in your Sheet are matched too, by sender name, but only when the subject looks like recruiting.
+recruiter_domains = [
+  "myworkday.com", "myworkdayjobs.com", "workday.com",
+  "greenhouse.io", "greenhouse-mail.io", "lever.co", "hire.lever.co",
+  "joinhandshake.com", "ashbyhq.com", "smartrecruiters.com", "icims.com",
+  "successfactors.com", "taleo.net", "jobvite.com", "hirevue.com", "avature.net",
+  "eightfold.ai", "phenompeople.com", "paradox.ai", "oraclecloud.com",
+]
+recruiting_subject_words = ["application", "applied", "interview", "candidate", "position", "role",
+  "intern", "recruit", "offer", "assessment", "next steps", "thank you for your interest", "schedule"]
+# Subjects containing any of these are job-board marketing, not recruiters: skipped.
+recruiter_ignore_subjects = ["sees you as a top applicant", "jobs you might like", "recommended jobs",
+  "new jobs for you", "job alert", "is hiring", "trending jobs"]
+thank_you_lookback_days = 14
+tools_dir = "03 Resources/internship-tools"   # where ats_tools.py lives (run nightly at 11pm, read-only)
+
+[icloud]
+# Read-only access to iCloud Mail (recruiter mail + thank-you check). The app-specific password
+# is stored in the macOS Keychain, not here. Leave address empty to turn iCloud off.
